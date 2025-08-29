@@ -1,0 +1,14 @@
+﻿@model DapperProject.Dtos.DepartmentDtos.CreateDepartmentDto
+@{
+    Layout = null;
+}
+
+<div class="container">
+    <form method="post">
+        <br /> <br />
+        <label>Departman Adı</label>
+        <input type="text" class="form-control" asp-for="DepartmentName"/>
+        <br />
+        <button class="btn btn-info">Departmanı Oluştur</button>
+    </form>
+</div>
