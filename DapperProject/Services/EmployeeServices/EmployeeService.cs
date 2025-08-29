@@ -53,6 +53,14 @@ namespace DapperProject.Services.EmployeeServices
             return value;
         }
 
+        public async Task<List<ResultEmployeeWithDepartmentDto>> GetEmployeeWithDepartmentsAsync()
+        {
+            string query = " Select Name,Surname,Salary,DepartmentName From TblEmployee Inner Join TblDepartment On TblEmployee.DepartmentId=TblDepartment.DepartmentId ";
+            var con = _context.CreateConnection();
+            var values = await con.QueryAsync<ResultEmployeeWithDepartmentDto>(query);
+            return values.ToList();
+        }
+
         public async Task UpdateEmployeeAsync(UpdateEmployeeDto updateEmployeeDto)
         {
             string query = " UPDATE TblEmployee SET Name = @name, Surname = @surname, Salary = @salary WHERE EmployeeId = @id ";

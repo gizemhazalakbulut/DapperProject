@@ -1,0 +1,22 @@
+﻿@model DapperProject.Dtos.EmployeeDtos.CreateEmployeeDto
+@{
+    Layout = null;
+}
+
+<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<div class="container">
+    <form method="post">
+        <br /> <br />
+        <label>Personel Adı</label>
+        <input type="text" class="form-control" asp-for="Name" />
+        <br />
+        <label>Personel Soyadı</label>
+        <input type="text" class="form-control" asp-for="Surname" />
+        <br />
+        <label>Personel Maaş</label>
+        <input type="text" class="form-control" asp-for="Salary" />
+        <br />
+        <button class="btn btn-info">Personel Oluştur</button>
+    </form>
+</div>

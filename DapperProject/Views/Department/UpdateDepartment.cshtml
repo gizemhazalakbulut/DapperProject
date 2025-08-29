@@ -1,6 +1,17 @@
-﻿
+﻿@model DapperProject.Dtos.DepartmentDtos.GetDepartmentByIdDto
 @{
     Layout = null;
 }
 
+<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
 
+<div class="container">
+    <br /><br />
+    <form method="post">
+        <input type="hidden" asp-for="DepartmentId"/>
+        <label>Departman Adı</label>
+        <input type="text" class="form-control" asp-for="DepartmentName" />
+        <br />
+        <button class="btn btn-success">Departmanı Güncelle</button>
+    </form>
+</div>

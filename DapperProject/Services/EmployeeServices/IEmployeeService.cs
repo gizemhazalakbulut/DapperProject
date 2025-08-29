@@ -11,5 +11,6 @@ namespace DapperProject.Services.EmployeeServices
         Task UpdateEmployeeAsync(UpdateEmployeeDto updateEmployeeDto);
         Task DeleteEmployeeAsync(int id);
         Task<GetEmployeeByIdDto> GetEmployeeByIdAsync(int id);
+        Task<List<ResultEmployeeWithDepartmentDto>> GetEmployeeWithDepartmentsAsync();
     }
 }
